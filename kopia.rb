@@ -4,27 +4,27 @@
 class Kopia < Formula
   desc "Fast and secure open source backup."
   homepage "https://kopia.io"
-  version "20261222.0.5721"
+  version "20261222.0.60231"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.5721/kopia-20261222.0.5721-macOS-x64.tar.gz"
-    sha256 "4f2ddbd331c38f1b87452959952d8622adcb92f660f5f512c44abb1aae280d81"
+    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-macOS-x64.tar.gz"
+    sha256 "2347845fcc26895dac90ab32f5e8a2064787b0a5a9125937ab731af4326c31b9"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.5721/kopia-20261222.0.5721-macOS-arm64.tar.gz"
-    sha256 "9b4aa8e9ab0482a55f676360b64d9651d1e2cf2d0a7295375743eeca940f8137"
+    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-macOS-arm64.tar.gz"
+    sha256 "bc9f6a4ea1894cbb444c4ec4f85bd04a310985fb173f9c084887b7e8214b3938"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.5721/kopia-20261222.0.5721-linux-x64.tar.gz"
-    sha256 "0579a5dce5df2f8fe2152ccdfddb890a3d00f2c8aef6ecb9c74a86dbd6899963"
+    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-linux-x64.tar.gz"
+    sha256 "6ae7cdc3fe05d993a9e98fcb09bfeea8b839110413171306b7a5e6c3645a906c"
   end
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.5721/kopia-20261222.0.5721-linux-arm.tar.gz"
+    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-linux-arm.tar.gz"
     sha256 ""
   end
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.5721/kopia-20261222.0.5721-linux-arm64.tar.gz"
-    sha256 "f76739698872517dbbcc314ec9b04956834d01e5228ac3487c8a66670e475c6b"
+    url "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-linux-arm64.tar.gz"
+    sha256 "b4d40c24d9c260434dd9b43251d6e141af6ec1ddc1727b77e32a09315c18d9f3"
   end
 
   def install
